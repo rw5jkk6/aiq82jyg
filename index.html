@@ -1,0 +1,1076 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <title>瀬戸内・呉＆宮島 船と新幹線の旅｜旅のしおり</title>
+  <style>
+    :root {
+      --bg: #f1f5f9;
+      --card: #ffffff;
+      --surface: #f8fafc;
+      --border: #dbe4ee;
+      --border-soft: #e6edf5;
+      --text: #0f172a;
+      --text-muted: #526378;
+      --navy: #0f2942;
+      --navy-mid: #1c4b70;
+      --sea: #1d7fa8;
+      --coral: #d95d39;
+      --hotel: #9a5b25;
+      --teal: #1b7a78;
+      --green: #2e7d32;
+      --warn-bg: #fff8ef;
+      --warn-border: #f3d4b0;
+      --warn-text: #9c4a12;
+      --tip-bg: #edf4fa;
+      --tip-border: #d5e4f0;
+      --tip-text: #36526d;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      overflow-x: hidden;
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      font-size: 14px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap {
+      width: 100%;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 16px 14px 48px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .wrap > * {
+      min-width: 0;
+      max-width: 100%;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #0f2942 0%, #1c4b70 60%, #24638a 100%);
+      color: #ffffff;
+      border-radius: 18px;
+      padding: 20px 18px 18px;
+      box-shadow: 0 8px 24px rgba(15, 41, 66, 0.14);
+    }
+
+    .hero-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: rgba(232, 196, 122, 0.2);
+      border: 1px solid rgba(232, 196, 122, 0.65);
+      color: #f6dfb0;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 6px;
+    }
+
+    .btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 11px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background 0.15s, transform 0.1s;
+    }
+
+    .btn-ghost:hover { background: rgba(255, 255, 255, 0.22); }
+    .btn-ghost:active { transform: scale(0.97); }
+
+    .hero h1 {
+      margin: 0 0 6px;
+      font-size: 21px;
+      font-weight: 800;
+      line-height: 1.3;
+      letter-spacing: 0.01em;
+    }
+
+    .hero-route {
+      margin: 0 0 14px;
+      font-size: 12.5px;
+      color: #cfe4f5;
+      line-height: 1.5;
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+
+    @media (min-width: 560px) {
+      .hero { padding: 24px 24px 20px; }
+      .hero h1 { font-size: 24px; }
+      .hero-stats { grid-template-columns: repeat(4, 1fr); }
+    }
+
+    .stat-box {
+      background: rgba(255, 255, 255, 0.11);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 11px;
+      padding: 8px 11px;
+    }
+
+    .stat-label {
+      font-size: 11px;
+      color: #b7d4ea;
+    }
+
+    .stat-val {
+      font-size: 13px;
+      font-weight: 700;
+      color: #ffffff;
+      margin-top: 1px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* Card */
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+      min-width: 0;
+      max-width: 100%;
+    }
+
+    @media (min-width: 560px) {
+      .card { padding: 18px 20px; }
+    }
+
+    .card-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-bottom: 10px;
+      margin-bottom: 12px;
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .card-title {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--navy);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .legend {
+      display: flex;
+      gap: 12px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .line-sea {
+      display: inline-block;
+      width: 16px;
+      border-top: 2.5px dashed var(--sea);
+    }
+
+    .line-rail {
+      display: inline-block;
+      width: 16px;
+      height: 2.5px;
+      background: var(--coral);
+    }
+
+    .svg-scroll {
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .svg-scroll::-webkit-scrollbar { display: none; }
+
+    /* Tabs */
+    .tabs {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      padding-bottom: 2px;
+    }
+
+    .tabs::-webkit-scrollbar { display: none; }
+
+    .tab-btn {
+      flex-shrink: 0;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text-muted);
+      font-size: 13px;
+      font-weight: 700;
+      padding: 9px 15px;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .tab-btn.active {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: #ffffff;
+    }
+
+    .badge-mini {
+      display: inline-block;
+      margin-left: 5px;
+      padding: 1px 6px;
+      border-radius: 6px;
+      font-size: 11px;
+      background: rgba(15, 41, 66, 0.1);
+      color: var(--navy);
+    }
+
+    .tab-btn.active .badge-mini {
+      background: rgba(255, 255, 255, 0.22);
+      color: #ffffff;
+    }
+
+    /* Day Filter */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .day-pills {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .day-pills::-webkit-scrollbar { display: none; }
+
+    .day-btn {
+      flex-shrink: 0;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 11px;
+      border-radius: 9px;
+      cursor: pointer;
+    }
+
+    .day-btn.active {
+      background: var(--card);
+      border-color: var(--border);
+      color: var(--navy);
+      font-weight: 700;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+    }
+
+    .note-inline {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    /* Day Sections */
+    .day-pill {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      color: #ffffff;
+      background: var(--navy);
+    }
+
+    .day-pill.coral { background: var(--coral); }
+    .day-pill.teal { background: var(--teal); }
+
+    .day-badge-right {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      background: var(--surface);
+      border: 1px solid var(--border-soft);
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .day-theme {
+      margin: 4px 0 0;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    /* Timeline */
+    .timeline {
+      position: relative;
+      padding-left: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: 5px;
+      top: 10px;
+      bottom: 10px;
+      width: 2px;
+      background: #d4e0ec;
+    }
+
+    .event {
+      position: relative;
+      background: var(--surface);
+      border: 1px solid var(--border-soft);
+      border-radius: 12px;
+      padding: 12px 13px;
+    }
+
+    .event-dot {
+      position: absolute;
+      left: -18px;
+      top: 16px;
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      background: var(--navy-mid);
+      border: 2.5px solid var(--card);
+      box-shadow: 0 0 0 1.5px var(--navy-mid);
+    }
+
+    .dot-ferry { background: var(--sea); box-shadow: 0 0 0 1.5px var(--sea); }
+    .dot-shinkansen { background: var(--coral); box-shadow: 0 0 0 1.5px var(--coral); }
+    .dot-hotel { background: var(--hotel); box-shadow: 0 0 0 1.5px var(--hotel); }
+    .dot-sight { background: var(--teal); box-shadow: 0 0 0 1.5px var(--teal); }
+    .dot-goal { background: var(--green); box-shadow: 0 0 0 1.5px var(--green); }
+
+    .ev-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 7px;
+      margin-bottom: 5px;
+    }
+
+    .ev-time {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, monospace;
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--navy);
+    }
+
+    .ev-cat {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 6px;
+      color: #ffffff;
+      background: #5a6c7d;
+    }
+
+    .cat-ferry { background: var(--sea); }
+    .cat-shinkansen { background: var(--coral); }
+    .cat-hotel { background: var(--hotel); }
+    .cat-sight { background: var(--teal); }
+    .cat-goal { background: var(--green); }
+    .cat-start { background: var(--navy); }
+
+    .ev-dur {
+      margin-left: auto;
+      font-size: 11.5px;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .ev-title {
+      margin: 0 0 4px;
+      font-size: 14.5px;
+      font-weight: 800;
+      color: var(--text);
+      line-height: 1.35;
+    }
+
+    .ev-desc {
+      margin: 0;
+      font-size: 13px;
+      color: #334155;
+      line-height: 1.55;
+    }
+
+    .ev-tips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 8px;
+    }
+
+    .tip {
+      font-size: 12px;
+      color: var(--tip-text);
+      background: var(--tip-bg);
+      border: 1px solid var(--tip-border);
+      border-radius: 7px;
+      padding: 3px 8px;
+    }
+
+    /* Guide Cards */
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    @media (min-width: 560px) {
+      .info-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    .info-box {
+      background: var(--surface);
+      border: 1px solid var(--border-soft);
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+
+    .info-box.warn {
+      background: var(--warn-bg);
+      border-color: var(--warn-border);
+    }
+
+    .info-title {
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 4px;
+    }
+
+    .info-box.warn .info-title { color: var(--warn-text); }
+
+    .info-text {
+      margin: 0;
+      font-size: 12.5px;
+      color: #334155;
+      line-height: 1.55;
+    }
+
+    /* Checklist */
+    .progress-wrap {
+      margin-bottom: 12px;
+    }
+
+    .progress-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-bottom: 5px;
+    }
+
+    .progress-track {
+      height: 8px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border-soft);
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--navy);
+      transition: width 0.25s ease;
+    }
+
+    .check-items {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .check-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 11px 12px;
+      border-radius: 11px;
+      background: var(--surface);
+      border: 1px solid var(--border-soft);
+      cursor: pointer;
+    }
+
+    .check-row input {
+      margin-top: 2px;
+      width: 17px;
+      height: 17px;
+      accent-color: var(--navy);
+      flex-shrink: 0;
+    }
+
+    .check-text {
+      font-size: 13.5px;
+      color: var(--text);
+      line-height: 1.45;
+    }
+
+    .check-text.done {
+      text-decoration: line-through;
+      color: var(--text-muted);
+    }
+
+    .check-group {
+      display: block;
+      font-size: 11.5px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .reset-btn {
+      border: none;
+      background: none;
+      color: var(--text-muted);
+      font-size: 12px;
+      text-decoration: underline;
+      cursor: pointer;
+    }
+
+    .hidden { display: none !important; }
+
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--navy);
+      color: #ffffff;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 10px 16px;
+      border-radius: 12px;
+      box-shadow: 0 8px 24px rgba(15, 41, 66, 0.28);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s;
+      z-index: 100;
+    }
+
+    .toast.show { opacity: 1; }
+
+    .footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--text-muted);
+      padding-top: 4px;
+    }
+
+    @media print {
+      .no-print { display: none !important; }
+      body { background: #ffffff; }
+      .wrap { padding: 0; max-width: 100%; }
+      .card { box-shadow: none; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <!-- Hero -->
+    <header class="hero">
+      <div class="hero-top">
+        <span class="hero-badge">TRAVEL ITINERARY ｜ 旅のしおり</span>
+        <div class="hero-actions no-print">
+          <button id="copyLineBtn" type="button" class="btn-ghost">LINE用コピー</button>
+          <button type="button" onclick="window.print()" class="btn-ghost">印刷 / PDF</button>
+        </div>
+      </div>
+      <h1>瀬戸内・呉＆宮島 船と新幹線の旅</h1>
+      <p class="hero-route">大阪南港 → 新門司港 → 新山口 → 広島 → 呉（泊）→ 宮島 → 広島 → 京都</p>
+      <div class="hero-stats">
+        <div class="stat-box">
+          <div class="stat-label">日程</div>
+          <div class="stat-val">土曜夜 〜 月曜</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">1泊目（土）</div>
+          <div class="stat-val">夜行フェリー船中</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">2泊目（日）</div>
+          <div class="stat-val">クレイトンベイホテル</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">解散</div>
+          <div class="stat-val">JR京都駅</div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Route Map -->
+    <section class="card">
+      <div class="card-head">
+        <h2 class="card-title">周遊ルートマップ</h2>
+        <div class="legend">
+          <span class="legend-item"><span class="line-sea"></span>フェリー・船路</span>
+          <span class="legend-item"><span class="line-rail"></span>鉄道・新幹線</span>
+        </div>
+      </div>
+      <div class="svg-scroll">
+        <svg viewBox="0 0 680 186" style="width:100%; min-width:520px; display:block;" role="img" aria-label="周遊ルートマップ">
+          <rect x="8" y="90" width="664" height="88" rx="12" fill="#eef6fb" stroke="#d5e7f3" stroke-width="1" />
+          <text x="560" y="166" text-anchor="middle" font-size="11" fill="#7aa0bc" letter-spacing="5">瀬戸内海</text>
+
+          <path d="M 594 108 C 485 174, 215 174, 84 114" fill="none" stroke="#1d7fa8" stroke-width="3" stroke-dasharray="7 5" stroke-linecap="round" />
+          <polygon points="84,114 97,112 93,122" fill="#1d7fa8" />
+          <rect x="262" y="146" width="166" height="22" rx="11" fill="#ffffff" stroke="#b9d7ea" />
+          <text x="345" y="160.5" text-anchor="middle" font-size="11" font-weight="700" fill="#0f2942">土夜｜名門大洋フェリー</text>
+
+          <path d="M 80 106 L 154 50" fill="none" stroke="#d95d39" stroke-width="2.5" stroke-linecap="round" />
+          <path d="M 154 50 L 350 50" fill="none" stroke="#d95d39" stroke-width="3.5" stroke-linecap="round" />
+          <text x="252" y="40" text-anchor="middle" font-size="11" font-weight="700" fill="#c24927">日｜新幹線（約35分）</text>
+
+          <path d="M 350 50 L 420 102" fill="none" stroke="#d95d39" stroke-width="2.5" stroke-linecap="round" />
+          <path d="M 420 102 Q 355 124 292 102" fill="none" stroke="#1d7fa8" stroke-width="3" stroke-dasharray="5 4" stroke-linecap="round" />
+          <rect x="323" y="114" width="66" height="18" rx="9" fill="#eef6fb" />
+          <text x="356" y="126.5" text-anchor="middle" font-size="11" font-weight="700" fill="#156589">月朝｜船</text>
+
+          <path d="M 292 102 L 350 50" fill="none" stroke="#d95d39" stroke-width="2.5" stroke-linecap="round" />
+          <path d="M 350 50 L 614 38" fill="none" stroke="#d95d39" stroke-width="3.5" stroke-linecap="round" />
+          <text x="488" y="34" text-anchor="middle" font-size="11" font-weight="700" fill="#c24927">月夕｜新幹線（約1時間40分）</text>
+
+          <circle cx="594" cy="108" r="7.5" fill="#0f2942" stroke="#ffffff" stroke-width="2.5" />
+          <text x="594" y="92" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0f2942">大阪南港</text>
+          <text x="594" y="128" text-anchor="middle" font-size="10" font-weight="800" fill="#0f2942">START</text>
+
+          <circle cx="80" cy="108" r="7" fill="#1d7fa8" stroke="#ffffff" stroke-width="2.5" />
+          <text x="64" y="136" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0f2942">新門司港</text>
+          <text x="64" y="150" text-anchor="middle" font-size="10" fill="#526378">日曜朝着</text>
+
+          <circle cx="154" cy="50" r="6.5" fill="#d95d39" stroke="#ffffff" stroke-width="2.5" />
+          <text x="154" y="32" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0f2942">新山口駅</text>
+
+          <circle cx="350" cy="50" r="7.5" fill="#d95d39" stroke="#ffffff" stroke-width="2.5" />
+          <text x="350" y="32" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0f2942">広島駅</text>
+
+          <circle cx="420" cy="102" r="7.5" fill="#9a5b25" stroke="#ffffff" stroke-width="2.5" />
+          <text x="434" y="106" text-anchor="start" font-size="11.5" font-weight="800" fill="#0f2942">呉（泊）</text>
+
+          <circle cx="292" cy="102" r="7.5" fill="#1b7a78" stroke="#ffffff" stroke-width="2.5" />
+          <text x="278" y="106" text-anchor="end" font-size="11.5" font-weight="800" fill="#0f2942">宮島</text>
+
+          <circle cx="614" cy="38" r="7.5" fill="#2e7d32" stroke="#ffffff" stroke-width="2.5" />
+          <text x="614" y="21" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0f2942">京都駅</text>
+          <text x="614" y="57" text-anchor="middle" font-size="10" font-weight="800" fill="#2e7d32">解散</text>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Tabs -->
+    <nav class="tabs no-print" role="tablist">
+      <button type="button" class="tab-btn active" data-tab="schedule">タイムスケジュール</button>
+      <button type="button" class="tab-btn" data-tab="guide">宿・交通のポイント</button>
+      <button type="button" class="tab-btn" data-tab="checklist">持ち物・確認 <span id="checkCountBadge" class="badge-mini">0/8</span></button>
+    </nav>
+
+    <!-- TAB 1: SCHEDULE -->
+    <main id="panel-schedule" style="display:flex; flex-direction:column; gap:12px;">
+      <div class="filter-bar no-print">
+        <div class="day-pills">
+          <button type="button" class="day-btn active" data-day="all">全日程</button>
+          <button type="button" class="day-btn" data-day="day1">Day 1｜土曜夜</button>
+          <button type="button" class="day-btn" data-day="day2">Day 2｜日曜・呉</button>
+          <button type="button" class="day-btn" data-day="day3">Day 3｜月曜・宮島</button>
+        </div>
+        <span class="note-inline">※ 時刻は目安です</span>
+      </div>
+      <div id="timelineContainer" style="display:flex; flex-direction:column; gap:14px;"></div>
+    </main>
+
+    <!-- TAB 2: GUIDE -->
+    <section id="panel-guide" class="hidden" style="display:flex; flex-direction:column; gap:14px;">
+      <div class="card">
+        <div class="card-head">
+          <h3 class="card-title">宿泊先：クレイトンベイホテル（呉）</h3>
+          <span class="day-badge-right">日曜泊</span>
+        </div>
+        <p class="info-text" style="margin-bottom:12px;">
+          呉湾を望むベイサイドホテル。JR呉駅・呉中央桟橋のどちらからも近く、翌朝の宮島行き乗船にも便利な立地です。
+        </p>
+        <div class="info-grid">
+          <div class="info-box">
+            <div class="info-title">JR呉駅からのアクセス</div>
+            <p class="info-text">無料シャトルバスまたはタクシーで約5〜10分。11:30以降の送迎便は予約制の場合があるため、到着時間に合わせて事前確認が安心です。</p>
+          </div>
+          <div class="info-box">
+            <div class="info-title">翌朝の呉中央桟橋へ</div>
+            <p class="info-text">朝の定期シャトルバス（またはタクシー約5分）で呉中央桟橋へ。荷物は宮島港のロッカーに預けると身軽に観光できます。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <h3 class="card-title">往路フェリー：名門大洋フェリー（大阪南港 → 新門司港）</h3>
+          <span class="day-badge-right">土曜夜発</span>
+        </div>
+        <div class="info-grid" style="margin-bottom:10px;">
+          <div class="info-box">
+            <div class="info-title">第2便（余裕あり・おすすめ）</div>
+            <p class="info-text"><strong>19:50発 → 翌 08:30着</strong><br/>土曜夜に集合しやすく、朝もゆっくり朝食をとって下船できます。</p>
+          </div>
+          <div class="info-box">
+            <div class="info-title">第1便（早朝到着プラン）</div>
+            <p class="info-text"><strong>17:00発 → 翌 05:30着</strong><br/>日曜の朝から山口・広島エリアをたっぷり回りたい場合の選択肢です。</p>
+          </div>
+        </div>
+        <p class="info-text">※ 大阪南港はニュートラム「フェリーターミナル駅」から徒歩約5分。新門司港到着後は、門司駅・小倉駅行きの無料送迎バスが運行されています。</p>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <h3 class="card-title">移動ルートのチェックポイント</h3>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:10px;">
+          <div class="info-box warn">
+            <div class="info-title">要注意：月曜朝の「呉港 → 宮島」の船便</div>
+            <p class="info-text">直行高速船（宮島・呉ブルーライン）は基本的に<strong>春〜秋の土日祝のみ運航</strong>です。平日の月曜は<strong>呉中央桟橋 → 広島港（宇品）乗換 → 宮島港</strong>ルート（瀬戸内海汽船）を利用するため、出発前に最新ダイヤをご確認ください。</p>
+          </div>
+          <div class="info-box">
+            <div class="info-title">新門司港 → 新山口駅 → 広島駅の移動</div>
+            <p class="info-text">無料送迎バスでJR門司駅へ出て山陽本線で新山口駅（約75分）→ 新幹線で広島駅（約35分）。※山口での立ち寄りがなければ、無料バスで<strong>JR小倉駅</strong>から新幹線直行（約50分）すると時短できます。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: CHECKLIST -->
+    <section id="panel-checklist" class="hidden">
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h3 class="card-title">持ち物・事前確認チェックリスト</h3>
+            <p class="day-theme">タップでチェックできます（端末に自動保存）</p>
+          </div>
+          <button id="resetChecksBtn" type="button" class="reset-btn">リセット</button>
+        </div>
+        <div class="progress-wrap">
+          <div class="progress-meta">
+            <span>準備の進み具合</span>
+            <strong id="progressText">0 / 8（0%）</strong>
+          </div>
+          <div class="progress-track">
+            <div id="progressBar" class="progress-fill"></div>
+          </div>
+        </div>
+        <div id="checklistItems" class="check-items"></div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      瀬戸内・呉＆宮島 船と新幹線の旅｜※ 時刻は目安です。出発前に最新ダイヤをご確認ください。
+    </footer>
+  </div>
+
+  <div id="toast" class="toast">コピーしました！</div>
+
+  <script>
+    const itinerary = [
+      {
+        dayId: "day1",
+        dayLabel: "Day 1｜土曜夜",
+        pillClass: "",
+        theme: "大阪南港から船旅スタート！",
+        badge: "船中泊",
+        events: [
+          {
+            time: "18:45", duration: "出航約60分前", category: "集合", catClass: "cat-start", dotClass: "",
+            title: "大阪南港フェリーターミナル 集合・乗船手続き",
+            desc: "ニュートラム「フェリーターミナル駅」から徒歩約5分。乗船手続きを済ませて、売店で夜食やおつまみを調達。",
+            tips: ["名門大洋フェリー 第2便（19:50発）想定"]
+          },
+          {
+            time: "19:50", duration: "約12時間40分", category: "フェリー", catClass: "cat-ferry", dotClass: "dot-ferry",
+            title: "大阪南港 出航（名門大洋フェリー → 新門司港）",
+            desc: "明石海峡大橋や瀬戸大橋のライトアップを眺めながら、船内レストランや展望浴場でゆったり。明日に備えて船内で就寝。",
+            tips: ["第1便なら 17:00発 → 翌05:30着", "心配な人は酔い止めがあると安心"]
+          }
+        ]
+      },
+      {
+        dayId: "day2",
+        dayLabel: "Day 2｜日曜日",
+        pillClass: "coral",
+        theme: "新門司上陸 → 新幹線で広島へ → 港町・呉ステイ",
+        badge: "呉泊",
+        events: [
+          {
+            time: "08:30", duration: "下船・バス", category: "フェリー", catClass: "cat-ferry", dotClass: "dot-ferry",
+            title: "新門司港 到着 → 無料送迎バスで駅へ",
+            desc: "船内で朝食を済ませて下船。到着に合わせて運行される無料送迎バス（予約不要）で門司駅・小倉駅方面へ。",
+            tips: []
+          },
+          {
+            time: "09:30", duration: "約75分", category: "移動", catClass: "", dotClass: "",
+            title: "新山口駅へ移動",
+            desc: "JR門司駅から山陽本線（下関乗換）などで新山口駅へ移動。",
+            tips: ["山口に用事がない場合は小倉駅から新幹線直行（約50分）も可"]
+          },
+          {
+            time: "11:15", duration: "約35分", category: "新幹線", catClass: "cat-shinkansen", dotClass: "dot-shinkansen",
+            title: "新山口駅 → 広島駅（山陽新幹線）",
+            desc: "新幹線で一気に広島へ！広島駅でお昼ごはん（広島お好み焼き等）や休憩を挟むのもおすすめ。",
+            tips: []
+          },
+          {
+            time: "13:15", duration: "約35分", category: "移動", catClass: "", dotClass: "",
+            title: "広島駅 → 呉駅（JR呉線・快速安芸路ライナー）",
+            desc: "車窓から瀬戸内海の海景色を眺めながら呉駅へ移動（普通列車の場合は約45〜50分）。",
+            tips: []
+          },
+          {
+            time: "14:00", duration: "約3時間", category: "観光", catClass: "cat-sight", dotClass: "dot-sight",
+            title: "呉エリア散策・観光",
+            desc: "2026年リニューアルの「大和ミュージアム」、本物の潜水艦に入れる「てつのくじら館」、迫力の「呉艦船めぐり」など港町を満喫！",
+            tips: ["ご当地グルメ：呉海自カレー・呉冷麺・メロンパン", "荷物は駅ロッカーかホテルへ先に預け"]
+          },
+          {
+            time: "17:30", duration: "呉駅から5〜10分", category: "宿泊", catClass: "cat-hotel", dotClass: "dot-hotel",
+            title: "クレイトンベイホテル 宿泊",
+            desc: "JR呉駅から無料シャトルバス（またはタクシー）でホテルへ。呉湾の夜景を楽しみ、夜はホテルディナーや呉の屋台・居酒屋で乾杯！",
+            tips: ["送迎シャトルバスは時間帯により事前予約制"]
+          }
+        ]
+      },
+      {
+        dayId: "day3",
+        dayLabel: "Day 3｜月曜日",
+        pillClass: "teal",
+        theme: "海から宮島へ！世界遺産観光 → 京都で解散",
+        badge: "帰路",
+        events: [
+          {
+            time: "08:30", duration: "約5分", category: "移動", catClass: "", dotClass: "",
+            title: "チェックアウト → 呉中央桟橋へ",
+            desc: "朝食後、ホテルのシャトルバスまたはタクシーで呉中央桟橋ターミナルへ移動。",
+            tips: ["乗船券の購入に15分ほど余裕を持つと安心"]
+          },
+          {
+            time: "09:15", duration: "約60〜90分", category: "フェリー", catClass: "cat-ferry", dotClass: "dot-ferry",
+            title: "呉港 → 宮島港（船で移動）",
+            desc: "瀬戸内海の島々を眺めながら海路で宮島へ！平日の月曜は「呉中央桟橋 → 広島港（宇品）乗換 → 宮島港」の瀬戸内海汽船ルートを利用（祝日運航日なら直行ブルーラインも）。",
+            tips: ["「宮島・呉 海の道きっぷ」がお得", "宮島港のロッカーに荷物を預けて身軽に観光"]
+          },
+          {
+            time: "10:45", duration: "約4時間", category: "観光", catClass: "cat-sight", dotClass: "dot-sight",
+            title: "宮島観光＆食べ歩きランチ",
+            desc: "世界遺産「嚴島神社」の参拝や大鳥居の記念撮影、表参道商店街での食べ歩きを満喫！時間があれば弥山ロープウェーや五重塔・千畳閣へ。",
+            tips: ["名物：焼きがき・あなごめし・揚げもみじ", "干潮・満潮時刻を事前チェックしておくと◎"]
+          },
+          {
+            time: "15:15", duration: "約45分", category: "移動", catClass: "", dotClass: "",
+            title: "宮島 → 広島駅（宮島フェリー ＋ JR山陽本線）",
+            desc: "宮島港からフェリー（約10分）で宮島口へ渡り、JR山陽本線（約28分）で広島駅へ戻ります。駅ビル「ekie」でお土産調達＆早めの夕食も◎。",
+            tips: []
+          },
+          {
+            time: "17:00", duration: "約1時間40分", category: "新幹線", catClass: "cat-shinkansen", dotClass: "dot-shinkansen",
+            title: "広島駅 → 京都駅（山陽・東海道新幹線 のぞみ）",
+            desc: "新幹線で京都へ！車内で旅の写真をシェアしながらゆったり帰路につきます。",
+            tips: ["お土産おすすめ：生もみじ・桐葉菓・尾道ラーメン"]
+          },
+          {
+            time: "18:40", duration: "GOAL", category: "解散", catClass: "cat-goal", dotClass: "dot-goal",
+            title: "京都駅 到着・解散",
+            desc: "お疲れさまでした！船と新幹線で瀬戸内をぐるっと巡る充実の旅、解散です。",
+            tips: []
+          }
+        ]
+      }
+    ];
+
+    const checklistData = [
+      { id: "c1", text: "名門大洋フェリーの予約・乗船便（1便／2便）確認", group: "予約・手配" },
+      { id: "c2", text: "クレイトンベイホテル予約＆無料シャトルバス時間確認", group: "予約・手配" },
+      { id: "c3", text: "月曜朝の「呉港 → 宮島」船ダイヤ確認（平日乗換／祝日直行）", group: "予約・手配" },
+      { id: "c4", text: "新幹線の切符手配（新山口→広島／広島→京都）", group: "予約・手配" },
+      { id: "c5", text: "宮島の干潮・満潮時刻をチェック", group: "観光メモ" },
+      { id: "c6", text: "船内でくつろげる部屋着・羽織もの（冷房対策）", group: "持ち物" },
+      { id: "c7", text: "モバイルバッテリー・充電ケーブル・イヤホン", group: "持ち物" },
+      { id: "c8", text: "酔い止め・歩きやすい靴（宮島散策用）", group: "持ち物" }
+    ];
+
+    let activeDay = "all";
+    const storageKey = "setouchi_trip_web_checks_v1";
+    let checkedState = {};
+    try { checkedState = JSON.parse(localStorage.getItem(storageKey) || "{}"); } catch (_) {}
+
+    function renderTimeline() {
+      const container = document.getElementById("timelineContainer");
+      const days = activeDay === "all" ? itinerary : itinerary.filter(d => d.dayId === activeDay);
+      container.innerHTML = days.map(day => `
+        <section class="card">
+          <div class="card-head">
+            <div>
+              <h2 class="card-title"><span class="day-pill ${day.pillClass}">${day.dayLabel}</span></h2>
+              <p class="day-theme">${day.theme}</p>
+            </div>
+            <span class="day-badge-right">${day.badge}</span>
+          </div>
+          <div class="timeline">
+            ${day.events.map(ev => `
+              <article class="event">
+                <span class="event-dot ${ev.dotClass}"></span>
+                <div class="ev-meta">
+                  <span class="ev-time">${ev.time}</span>
+                  <span class="ev-cat ${ev.catClass}">${ev.category}</span>
+                  <span class="ev-dur">${ev.duration}</span>
+                </div>
+                <h3 class="ev-title">${ev.title}</h3>
+                <p class="ev-desc">${ev.desc}</p>
+                ${ev.tips.length ? `<div class="ev-tips">${ev.tips.map(t => `<span class="tip">💡 ${t}</span>`).join("")}</div>` : ""}
+              </article>
+            `).join("")}
+          </div>
+        </section>
+      `).join("");
+    }
+
+    function renderChecklist() {
+      const list = document.getElementById("checklistItems");
+      list.innerHTML = checklistData.map(item => {
+        const checked = !!checkedState[item.id];
+        return `
+          <label class="check-row">
+            <input type="checkbox" data-id="${item.id}" ${checked ? "checked" : ""} />
+            <div>
+              <span class="check-text ${checked ? "done" : ""}">${item.text}</span>
+              <span class="check-group">${item.group}</span>
+            </div>
+          </label>
+        `;
+      }).join("");
+
+      list.querySelectorAll("input[type='checkbox']").forEach(cb => {
+        cb.addEventListener("change", e => {
+          checkedState[e.target.dataset.id] = e.target.checked;
+          try { localStorage.setItem(storageKey, JSON.stringify(checkedState)); } catch (_) {}
+          renderChecklist();
+        });
+      });
+
+      const done = checklistData.filter(i => checkedState[i.id]).length;
+      const total = checklistData.length;
+      const pct = Math.round((done / total) * 100);
+      document.getElementById("progressText").textContent = `${done} / ${total}（${pct}%）`;
+      document.getElementById("progressBar").style.width = `${pct}%`;
+      document.getElementById("checkCountBadge").textContent = `${done}/${total}`;
+    }
+
+    document.querySelectorAll(".tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const target = btn.dataset.tab;
+        document.querySelectorAll(".tab-btn").forEach(b => b.classList.toggle("active", b.dataset.tab === target));
+        ["schedule", "guide", "checklist"].forEach(p => {
+          document.getElementById(`panel-${p}`).classList.toggle("hidden", p !== target);
+        });
+      });
+    });
+
+    document.querySelectorAll(".day-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        activeDay = btn.dataset.day;
+        document.querySelectorAll(".day-btn").forEach(b => b.classList.toggle("active", b.dataset.day === activeDay));
+        renderTimeline();
+      });
+    });
+
+    document.getElementById("resetChecksBtn").addEventListener("click", () => {
+      checkedState = {};
+      try { localStorage.removeItem(storageKey); } catch (_) {}
+      renderChecklist();
+    });
+
+    function showToast(msg) {
+      const t = document.getElementById("toast");
+      t.textContent = msg;
+      t.classList.add("show");
+      setTimeout(() => t.classList.remove("show"), 2000);
+    }
+
+    document.getElementById("copyLineBtn").addEventListener("click", async () => {
+      const lines = ["【瀬戸内・呉＆宮島 船と新幹線の旅】", "土曜夜〜月曜（船中1泊＋呉1泊）", ""];
+      itinerary.forEach(d => {
+        lines.push(`■ ${d.dayLabel}`);
+        d.events.forEach(ev => lines.push(`${ev.time} ${ev.title}`));
+        lines.push("");
+      });
+      lines.push("※時刻は目安です");
+      const text = lines.join("\n");
+      try {
+        await navigator.clipboard.writeText(text);
+        showToast("LINE共有用テキストをコピーしました！");
+      } catch (_) {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        document.body.removeChild(ta);
+        showToast("LINE共有用テキストをコピーしました！");
+      }
+    });
+
+    renderTimeline();
+    renderChecklist();
+  </script>
+</body>
+</html>
